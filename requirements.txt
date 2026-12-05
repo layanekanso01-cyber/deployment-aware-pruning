@@ -1,0 +1,9 @@
+# Versions used for the reported results (Google Colab, Tesla T4)
+torch==2.14.1        # laptop CPU timing used torch 2.15.0+cpu
+transformers==5.24.0
+peft==0.22.0
+datasets==5.2.0
+accelerate
+lm_eval
+pandas
+matplotlib
