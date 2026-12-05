@@ -1,0 +1,173 @@
+{
+ "device": "cuda",
+ "dtype": "torch.float16",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.0",
+ "threads": 1,
+ "cpu": "x86_64",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "gpu": "Tesla T4",
+ "new_tokens": 64,
+ "rounds": 10,
+ "variants": {
+  "full": [],
+  "SL": [
+   [
+    "block",
+    5
+   ],
+   [
+    "block",
+    9
+   ],
+   [
+    "block",
+    10
+   ],
+   [
+    "block",
+    12
+   ],
+   [
+    "block",
+    13
+   ]
+  ],
+  "DA_gpu_decode": [
+   [
+    "attn",
+    3
+   ],
+   [
+    "attn",
+    5
+   ],
+   [
+    "attn",
+    6
+   ],
+   [
+    "attn",
+    8
+   ],
+   [
+    "attn",
+    12
+   ],
+   [
+    "attn",
+    17
+   ]
+  ],
+  "DA_cpu_decode": [
+   [
+    "attn",
+    3
+   ],
+   [
+    "attn",
+    5
+   ],
+   [
+    "attn",
+    6
+   ],
+   [
+    "attn",
+    8
+   ],
+   [
+    "block",
+    10
+   ],
+   [
+    "mlp",
+    11
+   ],
+   [
+    "attn",
+    12
+   ],
+   [
+    "block",
+    13
+   ],
+   [
+    "attn",
+    17
+   ]
+  ],
+  "DA_gpu_prefill1024": [
+   [
+    "attn",
+    3
+   ],
+   [
+    "attn",
+    5
+   ],
+   [
+    "attn",
+    6
+   ],
+   [
+    "attn",
+    8
+   ],
+   [
+    "mlp",
+    9
+   ],
+   [
+    "block",
+    10
+   ],
+   [
+    "mlp",
+    11
+   ],
+   [
+    "attn",
+    12
+   ],
+   [
+    "block",
+    13
+   ],
+   [
+    "attn",
+    17
+   ]
+  ],
+  "DA_cpu_prefill1024": [
+   [
+    "mlp",
+    5
+   ],
+   [
+    "mlp",
+    9
+   ],
+   [
+    "mlp",
+    10
+   ],
+   [
+    "mlp",
+    11
+   ],
+   [
+    "mlp",
+    12
+   ],
+   [
+    "mlp",
+    13
+   ],
+   [
+    "mlp",
+    14
+   ]
+  ]
+ }
+}

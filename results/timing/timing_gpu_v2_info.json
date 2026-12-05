@@ -1,0 +1,12 @@
+{
+ "device": "cuda",
+ "dtype": "torch.float16",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.0",
+ "threads": 1,
+ "cpu": "x86_64",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "gpu": "Tesla T4",
+ "new_tokens": 64,
+ "repeats": 7
+}

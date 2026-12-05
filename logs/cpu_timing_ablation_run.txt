@@ -1,0 +1,119 @@
+s 128 --rounds 10 --out speed_ablation_cpu.csv
+Loading TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T on cpu (torch.float32) ...
+Loading weights: 100%|███████████████████████████████████████████████████████████████| 201/201 [00:04<00:00, 42.95it/s]
+Checking that every pruned architecture is correct ...
+  check full                 max logit diff vs zeroing = 0
+  check SL3                  max logit diff vs zeroing = 0
+  check SL4                  max logit diff vs zeroing = 0
+  check DAc3                 max logit diff vs zeroing = 0
+  check DAc4                 max logit diff vs zeroing = 0
+  check Qc3                  max logit diff vs zeroing = 0
+  check Qc4                  max logit diff vs zeroing = 0
+  check DAg3                 max logit diff vs zeroing = 0
+  check DAg4                 max logit diff vs zeroing = 0
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\coe749\env_timing\Lib\site-packages\torch\nn\modules\module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `LlamaForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[cpu L=  128 round 1/10] full                 prefill=  1177.77 ms  decode=  84.80 ms/token
+[cpu L=  128 round 1/10] SL3                  prefill=  1049.69 ms  decode=  71.53 ms/token
+[cpu L=  128 round 1/10] SL4                  prefill=  1051.12 ms  decode=  70.82 ms/token
+[cpu L=  128 round 1/10] DAc3                 prefill=  1122.81 ms  decode=  80.26 ms/token
+[cpu L=  128 round 1/10] DAc4                 prefill=  1092.29 ms  decode=  81.60 ms/token
+[cpu L=  128 round 1/10] Qc3                  prefill=  1118.02 ms  decode=  81.08 ms/token
+[cpu L=  128 round 1/10] Qc4                  prefill=  1139.70 ms  decode=  82.06 ms/token
+[cpu L=  128 round 1/10] DAg3                 prefill=  1349.91 ms  decode=  90.95 ms/token
+[cpu L=  128 round 1/10] DAg4                 prefill=  1206.61 ms  decode=  84.68 ms/token
+[cpu L=  128 round 2/10] SL3                  prefill=  1172.50 ms  decode=  85.60 ms/token
+[cpu L=  128 round 2/10] SL4                  prefill=  1172.30 ms  decode=  80.89 ms/token
+[cpu L=  128 round 2/10] DAc3                 prefill=  1211.30 ms  decode=  86.50 ms/token
+[cpu L=  128 round 2/10] DAc4                 prefill=  1167.03 ms  decode=  79.62 ms/token
+[cpu L=  128 round 2/10] Qc3                  prefill=  1150.59 ms  decode=  79.86 ms/token
+[cpu L=  128 round 2/10] Qc4                  prefill=  1171.00 ms  decode=  73.86 ms/token
+[cpu L=  128 round 2/10] DAg3                 prefill=  1208.24 ms  decode=  87.77 ms/token
+[cpu L=  128 round 2/10] DAg4                 prefill=  1142.06 ms  decode=  89.07 ms/token
+[cpu L=  128 round 2/10] full                 prefill=  1239.99 ms  decode=  99.72 ms/token
+[cpu L=  128 round 3/10] SL4                  prefill=  1043.65 ms  decode=  82.17 ms/token
+[cpu L=  128 round 3/10] DAc3                 prefill=  1101.23 ms  decode=  83.06 ms/token
+[cpu L=  128 round 3/10] DAc4                 prefill=  1085.88 ms  decode=  74.92 ms/token
+[cpu L=  128 round 3/10] Qc3                  prefill=  1083.92 ms  decode=  74.66 ms/token
+[cpu L=  128 round 3/10] Qc4                  prefill=  1064.48 ms  decode=  78.75 ms/token
+[cpu L=  128 round 3/10] DAg3                 prefill=  1174.07 ms  decode=  81.24 ms/token
+[cpu L=  128 round 3/10] DAg4                 prefill=  1136.94 ms  decode=  83.65 ms/token
+[cpu L=  128 round 3/10] full                 prefill=  1267.97 ms  decode=  97.41 ms/token
+[cpu L=  128 round 3/10] SL3                  prefill=  1068.78 ms  decode=  78.19 ms/token
+[cpu L=  128 round 4/10] DAc3                 prefill=  1100.90 ms  decode=  82.76 ms/token
+[cpu L=  128 round 4/10] DAc4                 prefill=  1062.19 ms  decode=  72.46 ms/token
+[cpu L=  128 round 4/10] Qc3                  prefill=  1106.38 ms  decode=  79.16 ms/token
+[cpu L=  128 round 4/10] Qc4                  prefill=  1047.66 ms  decode=  79.49 ms/token
+[cpu L=  128 round 4/10] DAg3                 prefill=  1200.75 ms  decode=  80.36 ms/token
+[cpu L=  128 round 4/10] DAg4                 prefill=  1152.73 ms  decode=  67.61 ms/token
+[cpu L=  128 round 4/10] full                 prefill=  1279.19 ms  decode=  76.81 ms/token
+[cpu L=  128 round 4/10] SL3                  prefill=  1077.91 ms  decode=  66.29 ms/token
+[cpu L=  128 round 4/10] SL4                  prefill=  1022.40 ms  decode=  60.29 ms/token
+[cpu L=  128 round 5/10] DAc4                 prefill=  1087.37 ms  decode=  60.97 ms/token
+[cpu L=  128 round 5/10] Qc3                  prefill=  1142.25 ms  decode=  63.40 ms/token
+[cpu L=  128 round 5/10] Qc4                  prefill=  1047.03 ms  decode=  58.13 ms/token
+[cpu L=  128 round 5/10] DAg3                 prefill=  1122.79 ms  decode=  68.93 ms/token
+[cpu L=  128 round 5/10] DAg4                 prefill=  1057.04 ms  decode=  63.52 ms/token
+[cpu L=  128 round 5/10] full                 prefill=  1289.86 ms  decode=  72.69 ms/token
+[cpu L=  128 round 5/10] SL3                  prefill=  1100.52 ms  decode=  61.89 ms/token
+[cpu L=  128 round 5/10] SL4                  prefill=  1009.33 ms  decode=  58.13 ms/token
+[cpu L=  128 round 5/10] DAc3                 prefill=  1057.54 ms  decode=  64.15 ms/token
+[cpu L=  128 round 6/10] Qc3                  prefill=  1021.01 ms  decode=  64.23 ms/token
+[cpu L=  128 round 6/10] Qc4                  prefill=  1074.29 ms  decode=  58.19 ms/token
+[cpu L=  128 round 6/10] DAg3                 prefill=  1148.55 ms  decode=  64.70 ms/token
+[cpu L=  128 round 6/10] DAg4                 prefill=  1114.49 ms  decode=  62.85 ms/token
+[cpu L=  128 round 6/10] full                 prefill=  1235.38 ms  decode=  76.06 ms/token
+[cpu L=  128 round 6/10] SL3                  prefill=  1019.56 ms  decode=  61.96 ms/token
+[cpu L=  128 round 6/10] SL4                  prefill=  1030.35 ms  decode=  57.54 ms/token
+[cpu L=  128 round 6/10] DAc3                 prefill=  1071.83 ms  decode=  60.06 ms/token
+[cpu L=  128 round 6/10] DAc4                 prefill=  1070.02 ms  decode=  58.54 ms/token
+[cpu L=  128 round 7/10] Qc4                  prefill=  1090.44 ms  decode=  61.06 ms/token
+[cpu L=  128 round 7/10] DAg3                 prefill=  1064.25 ms  decode=  68.33 ms/token
+[cpu L=  128 round 7/10] DAg4                 prefill=  1108.02 ms  decode=  65.93 ms/token
+[cpu L=  128 round 7/10] full                 prefill=  1244.69 ms  decode=  73.31 ms/token
+[cpu L=  128 round 7/10] SL3                  prefill=  1092.81 ms  decode=  64.45 ms/token
+[cpu L=  128 round 7/10] SL4                  prefill=  1078.63 ms  decode=  62.18 ms/token
+[cpu L=  128 round 7/10] DAc3                 prefill=  1039.82 ms  decode=  71.17 ms/token
+[cpu L=  128 round 7/10] DAc4                 prefill=  1100.17 ms  decode=  63.13 ms/token
+[cpu L=  128 round 7/10] Qc3                  prefill=  1140.03 ms  decode=  62.76 ms/token
+[cpu L=  128 round 8/10] DAg3                 prefill=  1195.25 ms  decode=  65.03 ms/token
+[cpu L=  128 round 8/10] DAg4                 prefill=  1146.41 ms  decode=  67.21 ms/token
+[cpu L=  128 round 8/10] full                 prefill=  1189.21 ms  decode=  75.41 ms/token
+[cpu L=  128 round 8/10] SL3                  prefill=  1090.45 ms  decode=  61.45 ms/token
+[cpu L=  128 round 8/10] SL4                  prefill=  1050.74 ms  decode=  58.48 ms/token
+[cpu L=  128 round 8/10] DAc3                 prefill=  1094.35 ms  decode=  62.39 ms/token
+[cpu L=  128 round 8/10] DAc4                 prefill=  1092.19 ms  decode=  63.81 ms/token
+[cpu L=  128 round 8/10] Qc3                  prefill=  1050.10 ms  decode=  66.59 ms/token
+[cpu L=  128 round 8/10] Qc4                  prefill=  1097.77 ms  decode=  60.59 ms/token
+[cpu L=  128 round 9/10] DAg4                 prefill=  1201.37 ms  decode=  64.48 ms/token
+[cpu L=  128 round 9/10] full                 prefill=  1291.68 ms  decode=  70.48 ms/token
+[cpu L=  128 round 9/10] SL3                  prefill=  1085.83 ms  decode=  64.18 ms/token
+[cpu L=  128 round 9/10] SL4                  prefill=   972.22 ms  decode=  62.11 ms/token
+[cpu L=  128 round 9/10] DAc3                 prefill=  1121.23 ms  decode=  62.79 ms/token
+[cpu L=  128 round 9/10] DAc4                 prefill=  1100.87 ms  decode=  61.70 ms/token
+[cpu L=  128 round 9/10] Qc3                  prefill=  1143.45 ms  decode=  63.15 ms/token
+[cpu L=  128 round 9/10] Qc4                  prefill=  1090.80 ms  decode=  61.40 ms/token
+[cpu L=  128 round 9/10] DAg3                 prefill=  1085.17 ms  decode=  69.89 ms/token
+[cpu L=  128 round 10/10] full                 prefill=  1289.57 ms  decode=  70.47 ms/token
+[cpu L=  128 round 10/10] SL3                  prefill=  1120.66 ms  decode=  63.27 ms/token
+[cpu L=  128 round 10/10] SL4                  prefill=  1085.56 ms  decode=  59.47 ms/token
+[cpu L=  128 round 10/10] DAc3                 prefill=  1099.67 ms  decode=  64.43 ms/token
+[cpu L=  128 round 10/10] DAc4                 prefill=  1008.99 ms  decode=  63.01 ms/token
+[cpu L=  128 round 10/10] Qc3                  prefill=  1132.53 ms  decode=  61.98 ms/token
+[cpu L=  128 round 10/10] Qc4                  prefill=  1103.02 ms  decode=  61.90 ms/token
+[cpu L=  128 round 10/10] DAg3                 prefill=  1176.73 ms  decode=  66.46 ms/token
+[cpu L=  128 round 10/10] DAg4                 prefill=  1183.05 ms  decode=  62.78 ms/token
+
+device  prompt_len variant  prefill_ms_median  decode_ms_median  prefill_speedup  decode_speedup  prefill_saved_ms  decode_saved_ms
+   cpu         128    full            1256.33            75.734            1.000           1.000              0.00            0.000
+   cpu         128     SL3            1088.14            64.312            1.161           1.170            179.12           12.033
+   cpu         128     SL4            1047.19            61.197            1.193           1.215            204.52           14.901
+   cpu         128    DAc3            1100.29            67.800            1.152           1.128            168.59            8.115
+   cpu         128    DAc4            1089.78            63.471            1.161           1.172            173.73           10.890
+   cpu         128     Qc3            1125.27            65.407            1.131           1.142            147.92            9.057
+   cpu         128     Qc4            1090.62            61.653            1.160           1.219            173.82           13.409
+   cpu         128    DAg3            1175.40            69.412            1.078           1.067             90.36            4.495
+   cpu         128    DAg4            1144.23            66.572            1.099           1.122            113.70            8.686
+
+Saved speed_ablat

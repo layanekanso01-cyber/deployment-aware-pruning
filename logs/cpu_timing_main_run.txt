@@ -1,0 +1,211 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\windows\system32> cd C:\coe749
+>> env_timing\Scripts\python time_models.py --device cpu --threads 4 --variants_file variants_all.json --prompt_lens 128 --rounds 10 --out speed_curves_cpu_v2.csv
+Loading TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T on cpu (torch.float32) ...
+Loading weights: 100%|███████████████████████████████████████████████████████████████| 201/201 [00:04<00:00, 48.15it/s]
+Checking that every pruned architecture is correct ...
+  check full                 max logit diff vs zeroing = 0
+  check SL                   max logit diff vs zeroing = 0
+  check DA_gpu_decode        max logit diff vs zeroing = 0
+  check DA_cpu_decode        max logit diff vs zeroing = 0
+  check DA_gpu_prefill1024   max logit diff vs zeroing = 0
+  check DA_cpu_prefill1024   max logit diff vs zeroing = 0
+  check SL3                  max logit diff vs zeroing = 0
+  check DAg3                 max logit diff vs zeroing = 0
+  check SL4                  max logit diff vs zeroing = 0
+  check DAg4                 max logit diff vs zeroing = 0
+  check DAc4                 max logit diff vs zeroing = 0
+  check DAc5                 max logit diff vs zeroing = 0
+  check DAg5                 max logit diff vs zeroing = 0
+  check SL2                  max logit diff vs zeroing = 0
+  check SL6                  max logit diff vs zeroing = 0
+  check DAc3                 max logit diff vs zeroing = 0
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\coe749\env_timing\Lib\site-packages\torch\nn\modules\module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `LlamaForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[cpu L=  128 round 1/10] full                 prefill=  1266.92 ms  decode=  71.08 ms/token
+[cpu L=  128 round 1/10] SL                   prefill=   956.34 ms  decode=  56.63 ms/token
+[cpu L=  128 round 1/10] DA_gpu_decode        prefill=  1188.12 ms  decode=  71.11 ms/token
+[cpu L=  128 round 1/10] DA_cpu_decode        prefill=   974.07 ms  decode=  68.30 ms/token
+[cpu L=  128 round 1/10] DA_gpu_prefill1024   prefill=  1028.11 ms  decode=  67.59 ms/token
+[cpu L=  128 round 1/10] DA_cpu_prefill1024   prefill=   935.28 ms  decode=  63.16 ms/token
+[cpu L=  128 round 1/10] SL3                  prefill=  1080.43 ms  decode=  67.00 ms/token
+[cpu L=  128 round 1/10] DAg3                 prefill=  1153.13 ms  decode=  66.27 ms/token
+[cpu L=  128 round 1/10] SL4                  prefill=  1027.37 ms  decode=  60.64 ms/token
+[cpu L=  128 round 1/10] DAg4                 prefill=  1101.27 ms  decode=  63.71 ms/token
+[cpu L=  128 round 1/10] DAc4                 prefill=  1050.67 ms  decode=  61.79 ms/token
+[cpu L=  128 round 1/10] DAc5                 prefill=   962.09 ms  decode=  55.99 ms/token
+[cpu L=  128 round 1/10] DAg5                 prefill=  1058.90 ms  decode=  63.38 ms/token
+[cpu L=  128 round 1/10] SL2                  prefill=  1070.34 ms  decode=  64.34 ms/token
+[cpu L=  128 round 1/10] SL6                  prefill=   862.06 ms  decode=  52.08 ms/token
+[cpu L=  128 round 1/10] DAc3                 prefill=  1001.84 ms  decode=  61.14 ms/token
+[cpu L=  128 round 2/10] SL                   prefill=   919.96 ms  decode=  56.33 ms/token
+[cpu L=  128 round 2/10] DA_gpu_decode        prefill=  1096.66 ms  decode=  66.02 ms/token
+[cpu L=  128 round 2/10] DA_cpu_decode        prefill=   962.21 ms  decode=  72.60 ms/token
+[cpu L=  128 round 2/10] DA_gpu_prefill1024   prefill=  1041.91 ms  decode=  61.44 ms/token
+[cpu L=  128 round 2/10] DA_cpu_prefill1024   prefill=  1012.20 ms  decode=  57.84 ms/token
+[cpu L=  128 round 2/10] SL3                  prefill=  1030.85 ms  decode=  63.87 ms/token
+[cpu L=  128 round 2/10] DAg3                 prefill=  1101.75 ms  decode=  66.21 ms/token
+[cpu L=  128 round 2/10] SL4                  prefill=   968.29 ms  decode=  63.47 ms/token
+[cpu L=  128 round 2/10] DAg4                 prefill=  1079.28 ms  decode=  60.96 ms/token
+[cpu L=  128 round 2/10] DAc4                 prefill=  1040.10 ms  decode=  61.12 ms/token
+[cpu L=  128 round 2/10] DAc5                 prefill=   930.68 ms  decode=  55.10 ms/token
+[cpu L=  128 round 2/10] DAg5                 prefill=  1050.54 ms  decode=  63.41 ms/token
+[cpu L=  128 round 2/10] SL2                  prefill=  1098.11 ms  decode=  65.90 ms/token
+[cpu L=  128 round 2/10] SL6                  prefill=   851.41 ms  decode=  53.33 ms/token
+[cpu L=  128 round 2/10] DAc3                 prefill=  1019.35 ms  decode=  60.60 ms/token
+[cpu L=  128 round 2/10] full                 prefill=  1175.57 ms  decode=  71.78 ms/token
+[cpu L=  128 round 3/10] DA_gpu_decode        prefill=  1099.92 ms  decode=  65.35 ms/token
+[cpu L=  128 round 3/10] DA_cpu_decode        prefill=  1007.71 ms  decode=  67.61 ms/token
+[cpu L=  128 round 3/10] DA_gpu_prefill1024   prefill=   988.38 ms  decode=  60.26 ms/token
+[cpu L=  128 round 3/10] DA_cpu_prefill1024   prefill=   932.32 ms  decode=  54.86 ms/token
+[cpu L=  128 round 3/10] SL3                  prefill=   985.12 ms  decode=  59.85 ms/token
+[cpu L=  128 round 3/10] DAg3                 prefill=  1046.48 ms  decode=  62.10 ms/token
+[cpu L=  128 round 3/10] SL4                  prefill=   963.00 ms  decode=  57.18 ms/token
+[cpu L=  128 round 3/10] DAg4                 prefill=  1032.84 ms  decode=  61.00 ms/token
+[cpu L=  128 round 3/10] DAc4                 prefill=  1039.66 ms  decode=  66.05 ms/token
+[cpu L=  128 round 3/10] DAc5                 prefill=   938.97 ms  decode=  56.30 ms/token
+[cpu L=  128 round 3/10] DAg5                 prefill=  1078.78 ms  decode=  62.51 ms/token
+[cpu L=  128 round 3/10] SL2                  prefill=  1061.99 ms  decode=  68.59 ms/token
+[cpu L=  128 round 3/10] SL6                  prefill=   880.21 ms  decode=  51.69 ms/token
+[cpu L=  128 round 3/10] DAc3                 prefill=   982.49 ms  decode=  64.45 ms/token
+[cpu L=  128 round 3/10] full                 prefill=  1203.36 ms  decode=  70.12 ms/token
+[cpu L=  128 round 3/10] SL                   prefill=   911.36 ms  decode=  53.92 ms/token
+[cpu L=  128 round 4/10] DA_cpu_decode        prefill=   933.33 ms  decode=  56.00 ms/token
+[cpu L=  128 round 4/10] DA_gpu_prefill1024   prefill=   921.44 ms  decode=  53.74 ms/token
+[cpu L=  128 round 4/10] DA_cpu_prefill1024   prefill=   967.74 ms  decode=  59.67 ms/token
+[cpu L=  128 round 4/10] SL3                  prefill=  1019.65 ms  decode=  59.61 ms/token
+[cpu L=  128 round 4/10] DAg3                 prefill=  1057.28 ms  decode=  65.14 ms/token
+[cpu L=  128 round 4/10] SL4                  prefill=  1025.74 ms  decode=  61.68 ms/token
+[cpu L=  128 round 4/10] DAg4                 prefill=  1073.51 ms  decode=  60.50 ms/token
+[cpu L=  128 round 4/10] DAc4                 prefill=   979.24 ms  decode=  57.77 ms/token
+[cpu L=  128 round 4/10] DAc5                 prefill=   938.00 ms  decode=  63.06 ms/token
+[cpu L=  128 round 4/10] DAg5                 prefill=  1087.55 ms  decode=  63.51 ms/token
+[cpu L=  128 round 4/10] SL2                  prefill=  1058.86 ms  decode=  62.81 ms/token
+[cpu L=  128 round 4/10] SL6                  prefill=   843.54 ms  decode=  50.74 ms/token
+[cpu L=  128 round 4/10] DAc3                 prefill=   978.58 ms  decode=  58.40 ms/token
+[cpu L=  128 round 4/10] full                 prefill=  1129.55 ms  decode=  68.44 ms/token
+[cpu L=  128 round 4/10] SL                   prefill=   903.60 ms  decode=  54.13 ms/token
+[cpu L=  128 round 4/10] DA_gpu_decode        prefill=  1098.13 ms  decode=  64.41 ms/token
+[cpu L=  128 round 5/10] DA_gpu_prefill1024   prefill=   910.72 ms  decode=  53.74 ms/token
+[cpu L=  128 round 5/10] DA_cpu_prefill1024   prefill=   885.09 ms  decode=  54.82 ms/token
+[cpu L=  128 round 5/10] SL3                  prefill=   987.84 ms  decode=  59.27 ms/token
+[cpu L=  128 round 5/10] DAg3                 prefill=  1061.93 ms  decode=  65.82 ms/token
+[cpu L=  128 round 5/10] SL4                  prefill=  1023.91 ms  decode=  57.26 ms/token
+[cpu L=  128 round 5/10] DAg4                 prefill=  1031.54 ms  decode=  60.01 ms/token
+[cpu L=  128 round 5/10] DAc4                 prefill=   962.67 ms  decode=  57.81 ms/token
+[cpu L=  128 round 5/10] DAc5                 prefill=   917.01 ms  decode=  54.97 ms/token
+[cpu L=  128 round 5/10] DAg5                 prefill=  1040.77 ms  decode=  61.87 ms/token
+[cpu L=  128 round 5/10] SL2                  prefill=  1037.58 ms  decode=  62.09 ms/token
+[cpu L=  128 round 5/10] SL6                  prefill=   835.07 ms  decode=  50.40 ms/token
+[cpu L=  128 round 5/10] DAc3                 prefill=   963.40 ms  decode=  58.03 ms/token
+[cpu L=  128 round 5/10] full                 prefill=  1119.29 ms  decode=  67.55 ms/token
+[cpu L=  128 round 5/10] SL                   prefill=   882.92 ms  decode=  53.55 ms/token
+[cpu L=  128 round 5/10] DA_gpu_decode        prefill=  1047.04 ms  decode=  62.46 ms/token
+[cpu L=  128 round 5/10] DA_cpu_decode        prefill=   915.01 ms  decode=  55.42 ms/token
+[cpu L=  128 round 6/10] DA_cpu_prefill1024   prefill=   896.89 ms  decode=  54.28 ms/token
+[cpu L=  128 round 6/10] SL3                  prefill=   983.63 ms  decode=  58.94 ms/token
+[cpu L=  128 round 6/10] DAg3                 prefill=  1034.71 ms  decode=  61.70 ms/token
+[cpu L=  128 round 6/10] SL4                  prefill=   947.44 ms  decode=  56.40 ms/token
+[cpu L=  128 round 6/10] DAg4                 prefill=  1017.46 ms  decode=  59.87 ms/token
+[cpu L=  128 round 6/10] DAc4                 prefill=   972.62 ms  decode=  57.34 ms/token
+[cpu L=  128 round 6/10] DAc5                 prefill=   915.39 ms  decode=  55.02 ms/token
+[cpu L=  128 round 6/10] DAg5                 prefill=  1137.97 ms  decode=  71.32 ms/token
+[cpu L=  128 round 6/10] SL2                  prefill=  1313.79 ms  decode=  71.53 ms/token
+[cpu L=  128 round 6/10] SL6                  prefill=   944.31 ms  decode=  60.00 ms/token
+[cpu L=  128 round 6/10] DAc3                 prefill=  1216.73 ms  decode=  60.52 ms/token
+[cpu L=  128 round 6/10] full                 prefill=  1155.60 ms  decode=  68.66 ms/token
+[cpu L=  128 round 6/10] SL                   prefill=   888.83 ms  decode=  60.44 ms/token
+[cpu L=  128 round 6/10] DA_gpu_decode        prefill=  1082.45 ms  decode=  63.34 ms/token
+[cpu L=  128 round 6/10] DA_cpu_decode        prefill=   989.39 ms  decode=  57.48 ms/token
+[cpu L=  128 round 6/10] DA_gpu_prefill1024   prefill=   907.33 ms  decode=  53.13 ms/token
+[cpu L=  128 round 7/10] SL3                  prefill=   996.01 ms  decode=  59.43 ms/token
+[cpu L=  128 round 7/10] DAg3                 prefill=  1047.87 ms  decode=  61.97 ms/token
+[cpu L=  128 round 7/10] SL4                  prefill=   939.90 ms  decode=  56.69 ms/token
+[cpu L=  128 round 7/10] DAg4                 prefill=  1016.01 ms  decode=  59.93 ms/token
+[cpu L=  128 round 7/10] DAc4                 prefill=   964.73 ms  decode=  57.47 ms/token
+[cpu L=  128 round 7/10] DAc5                 prefill=   912.72 ms  decode=  54.58 ms/token
+[cpu L=  128 round 7/10] DAg5                 prefill=  1043.65 ms  decode=  61.43 ms/token
+[cpu L=  128 round 7/10] SL2                  prefill=  1030.41 ms  decode=  61.73 ms/token
+[cpu L=  128 round 7/10] SL6                  prefill=   835.05 ms  decode=  50.45 ms/token
+[cpu L=  128 round 7/10] DAc3                 prefill=   967.50 ms  decode=  58.18 ms/token
+[cpu L=  128 round 7/10] full                 prefill=  1117.56 ms  decode=  67.76 ms/token
+[cpu L=  128 round 7/10] SL                   prefill=   881.76 ms  decode=  53.17 ms/token
+[cpu L=  128 round 7/10] DA_gpu_decode        prefill=  1054.68 ms  decode=  62.53 ms/token
+[cpu L=  128 round 7/10] DA_cpu_decode        prefill=   932.78 ms  decode=  54.98 ms/token
+[cpu L=  128 round 7/10] DA_gpu_prefill1024   prefill=   884.73 ms  decode=  53.20 ms/token
+[cpu L=  128 round 7/10] DA_cpu_prefill1024   prefill=   888.86 ms  decode=  54.40 ms/token
+[cpu L=  128 round 8/10] DAg3                 prefill=  1041.89 ms  decode=  67.02 ms/token
+[cpu L=  128 round 8/10] SL4                  prefill=  1089.82 ms  decode=  59.08 ms/token
+[cpu L=  128 round 8/10] DAg4                 prefill=  1070.48 ms  decode=  64.81 ms/token
+[cpu L=  128 round 8/10] DAc4                 prefill=   993.33 ms  decode=  59.36 ms/token
+[cpu L=  128 round 8/10] DAc5                 prefill=   933.64 ms  decode=  56.85 ms/token
+[cpu L=  128 round 8/10] DAg5                 prefill=  1075.65 ms  decode=  68.88 ms/token
+[cpu L=  128 round 8/10] SL2                  prefill=  1103.77 ms  decode=  64.50 ms/token
+[cpu L=  128 round 8/10] SL6                  prefill=   883.84 ms  decode=  55.54 ms/token
+[cpu L=  128 round 8/10] DAc3                 prefill=  1013.19 ms  decode=  61.37 ms/token
+[cpu L=  128 round 8/10] full                 prefill=  1260.59 ms  decode=  70.77 ms/token
+[cpu L=  128 round 8/10] SL                   prefill=   919.20 ms  decode=  53.95 ms/token
+[cpu L=  128 round 8/10] DA_gpu_decode        prefill=  1056.86 ms  decode=  63.09 ms/token
+[cpu L=  128 round 8/10] DA_cpu_decode        prefill=   934.56 ms  decode=  54.90 ms/token
+[cpu L=  128 round 8/10] DA_gpu_prefill1024   prefill=   884.92 ms  decode=  52.78 ms/token
+[cpu L=  128 round 8/10] DA_cpu_prefill1024   prefill=   876.76 ms  decode=  53.92 ms/token
+[cpu L=  128 round 8/10] SL3                  prefill=   970.33 ms  decode=  59.26 ms/token
+[cpu L=  128 round 9/10] SL4                  prefill=   939.58 ms  decode=  56.43 ms/token
+[cpu L=  128 round 9/10] DAg4                 prefill=  1012.00 ms  decode=  60.19 ms/token
+[cpu L=  128 round 9/10] DAc4                 prefill=   968.84 ms  decode=  57.52 ms/token
+[cpu L=  128 round 9/10] DAc5                 prefill=   916.49 ms  decode=  54.58 ms/token
+[cpu L=  128 round 9/10] DAg5                 prefill=  1042.82 ms  decode=  61.96 ms/token
+[cpu L=  128 round 9/10] SL2                  prefill=  1032.70 ms  decode=  62.42 ms/token
+[cpu L=  128 round 9/10] SL6                  prefill=   866.56 ms  decode=  50.61 ms/token
+[cpu L=  128 round 9/10] DAc3                 prefill=   966.83 ms  decode=  58.16 ms/token
+[cpu L=  128 round 9/10] full                 prefill=  1121.92 ms  decode=  67.69 ms/token
+[cpu L=  128 round 9/10] SL                   prefill=   886.07 ms  decode=  53.31 ms/token
+[cpu L=  128 round 9/10] DA_gpu_decode        prefill=  1048.87 ms  decode=  62.50 ms/token
+[cpu L=  128 round 9/10] DA_cpu_decode        prefill=   920.13 ms  decode=  54.83 ms/token
+[cpu L=  128 round 9/10] DA_gpu_prefill1024   prefill=   892.07 ms  decode=  52.99 ms/token
+[cpu L=  128 round 9/10] DA_cpu_prefill1024   prefill=   880.33 ms  decode=  53.74 ms/token
+[cpu L=  128 round 9/10] SL3                  prefill=   971.67 ms  decode=  59.21 ms/token
+[cpu L=  128 round 9/10] DAg3                 prefill=  1050.24 ms  decode=  61.61 ms/token
+[cpu L=  128 round 10/10] DAg4                 prefill=  1025.30 ms  decode=  59.97 ms/token
+[cpu L=  128 round 10/10] DAc4                 prefill=   967.24 ms  decode=  59.68 ms/token
+[cpu L=  128 round 10/10] DAc5                 prefill=   949.02 ms  decode=  54.82 ms/token
+[cpu L=  128 round 10/10] DAg5                 prefill=  1045.23 ms  decode=  62.00 ms/token
+[cpu L=  128 round 10/10] SL2                  prefill=  1046.90 ms  decode=  62.13 ms/token
+[cpu L=  128 round 10/10] SL6                  prefill=   844.84 ms  decode=  50.50 ms/token
+[cpu L=  128 round 10/10] DAc3                 prefill=   975.45 ms  decode=  57.95 ms/token
+[cpu L=  128 round 10/10] full                 prefill=  1139.79 ms  decode=  68.97 ms/token
+[cpu L=  128 round 10/10] SL                   prefill=   894.50 ms  decode=  53.60 ms/token
+[cpu L=  128 round 10/10] DA_gpu_decode        prefill=  1057.76 ms  decode=  63.10 ms/token
+[cpu L=  128 round 10/10] DA_cpu_decode        prefill=   964.83 ms  decode=  57.03 ms/token
+[cpu L=  128 round 10/10] DA_gpu_prefill1024   prefill=   912.62 ms  decode=  53.05 ms/token
+[cpu L=  128 round 10/10] DA_cpu_prefill1024   prefill=   877.29 ms  decode=  56.28 ms/token
+[cpu L=  128 round 10/10] SL3                  prefill=  1041.66 ms  decode=  59.86 ms/token
+[cpu L=  128 round 10/10] DAg3                 prefill=  1045.79 ms  decode=  61.66 ms/token
+[cpu L=  128 round 10/10] SL4                  prefill=   941.99 ms  decode=  56.23 ms/token
+
+device  prompt_len            variant  prefill_ms_median  decode_ms_median  prefill_speedup  decode_speedup  prefill_saved_ms  decode_saved_ms
+   cpu         128               full            1147.70            68.820            1.000           1.000              0.00            0.000
+   cpu         128                 SL             899.05            53.934            1.276           1.272            250.45           14.519
+   cpu         128      DA_gpu_decode            1070.10            63.222            1.069           1.083             75.98            5.207
+   cpu         128      DA_cpu_decode             948.39            56.515            1.215           1.214            199.00           12.036
+   cpu         128 DA_gpu_prefill1024             911.67            53.468            1.241           1.274            228.51           14.625
+   cpu         128 DA_cpu_prefill1024             892.88            54.840            1.281           1.243            250.15           13.650
+   cpu         128                SL3             991.93            59.519            1.148           1.146            147.48            8.653
+   cpu         128               DAg3            1049.05            63.618            1.079           1.089             83.91            5.678
+   cpu         128                SL4             965.64            57.221            1.202           1.197            190.07           11.163
+   cpu         128               DAg4            1032.19            60.344            1.110           1.131            112.21            7.883
+   cpu         128               DAc4             975.93            58.585            1.161           1.176            160.16           10.227
+   cpu         128               DAc5             932.16            55.058            1.243           1.245            222.82           13.733
+   cpu         128               DAg5            1054.72            62.946            1.083           1.098             86.83            6.024
+   cpu         128                SL2            1060.42            63.575            1.085           1.089             88.18            5.756
+   cpu         128                SL6             856.74            51.215            1.345           1.345            290.48           17.504
+   cpu         128               DAc3             980.54            59.463            1.161           1.164            156.05            9.554
+
+Saved speed_curves_cpu_v2.csv, speed_curves_cpu_v2_raw.csv and speed_curves_cpu_v2_info.json
+PS C:\coe749>
+PS C:\coe749>
+
+

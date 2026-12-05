@@ -1,0 +1,27 @@
+{
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.0",
+  "peft": "0.22.0",
+  "datasets": "5.2.0",
+  "gpu": "Tesla T4",
+  "seed": 1234,
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "lr": 0.0001,
+    "cutoff_len": 256,
+    "batch": 64,
+    "steps": 200,
+    "warmup": 20
+  }
+}

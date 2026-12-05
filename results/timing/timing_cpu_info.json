@@ -1,0 +1,12 @@
+{
+ "device": "cpu",
+ "dtype": "torch.float32",
+ "torch": "2.15.0+cpu",
+ "transformers": "5.24.0",
+ "threads": 4,
+ "cpu": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+ "platform": "Windows-10-10.0.26200-SP0",
+ "gpu": null,
+ "new_tokens": 16,
+ "repeats": 3
+}

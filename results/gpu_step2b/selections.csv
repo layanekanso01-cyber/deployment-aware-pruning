@@ -1,0 +1,6 @@
+variant,units,n_units,sum_single_dPPL,pred_saving_gpu_decode,pred_saving_cpu_decode,pred_saving_gpu_prefill1024,pred_saving_cpu_prefill1024
+SL,block5 block9 block10 block12 block13,5,15.361,3.7,19.4,30.9,2495.5
+DA_gpu_decode,attn3 attn5 attn6 attn8 attn12 attn17,6,5.818,4.14,9.36,13.32,579.6
+DA_cpu_decode,attn3 attn5 attn6 attn8 block10 mlp11 attn12 block13 attn17,9,13.188,5.85,19.57,29.95,1980.3
+DA_gpu_prefill1024,attn3 attn5 attn6 attn8 mlp9 block10 mlp11 attn12 block13 attn17,10,15.396,6.08,22.02,34.22,2382.8
+DA_cpu_prefill1024,mlp5 mlp9 mlp10 mlp11 mlp12 mlp13 mlp14,7,15.824,1.61,17.15,29.89,2817.5

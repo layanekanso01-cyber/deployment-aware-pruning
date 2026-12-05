@@ -1,0 +1,7 @@
+variant,units,params_removed_%,ppl_before_lora,ppl_after_lora,train_min,pred_saving_gpu_decode,pred_saving_cpu_decode,pred_saving_gpu_prefill1024,pred_saving_cpu_prefill1024
+full,,0.0,16.53,,0.0,,,,
+SL,block5 block9 block10 block12 block13,20.0,48.56,29.66,17.6,3.7,19.4,30.9,2495.5
+DA_gpu_decode,attn3 attn5 attn6 attn8 attn12 attn17,5.1,26.78,21.04,20.3,4.14,9.36,13.32,579.6
+DA_cpu_decode,attn3 attn5 attn6 attn8 block10 mlp11 attn12 block13 attn17,16.3,57.22,28.91,17.8,5.85,19.57,29.95,1980.3
+DA_gpu_prefill1024,attn3 attn5 attn6 attn8 mlp9 block10 mlp11 attn12 block13 attn17,19.4,74.82,31.26,17.2,6.08,22.02,34.22,2382.8
+DA_cpu_prefill1024,mlp5 mlp9 mlp10 mlp11 mlp12 mlp13 mlp14,22.0,438.0,40.44,18.0,1.61,17.15,29.89,2817.5
